@@ -15,12 +15,12 @@ export default function WorkerMessagesPage() {
   const [selectedChat, setSelectedChat] = useState(0);
 
   useEffect(() => {
-    if (!isLoggedIn || userRole !== 'professional') {
+    if (!isLoggedIn || userRole !== 'worker') {
       router.push('/login');
     }
   }, [isLoggedIn, userRole, router]);
 
-  if (!isLoggedIn || userRole !== 'professional') {
+  if (!isLoggedIn || userRole !== 'worker') {
     return null;
   }
 
